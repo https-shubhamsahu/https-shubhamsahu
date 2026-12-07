@@ -95,21 +95,13 @@ Pick a corner, then hit Submit on the issue that opens. A GitHub Action rolls my
 
 </div>
 
-## Build note: 6 October 2026
+## Away games
 
-[NO SUS Canary](https://github.com/https-shubhamsahu/nosus-canary) gives readers distinct copies of a note and matches leaked text against those copies. An important distinction: a match identifies a copy, not the person who shared it. When too little distinguishing text survives, the documented matcher names nobody.
+Code merged into projects other people maintain:
 
-A useful result should explain what matched, what evidence is missing, and what the result cannot prove. I’m interested in how other builders communicate inconclusive results without making the interface confusing.
-
-[Read the implementation and its limits](https://github.com/https-shubhamsahu/nosus-canary#more) · [Join the conversation on X](https://x.com/isagi0011/status/2107338612568420439)
-
-## Build note: 7 October 2026
-
-The [Aurigen C3 Rover](https://github.com/https-shubhamsahu/aurigen-c3-rover) documentation includes a separate servo diagnostic for its ESP32-C3 and four SG90 servos. Before debugging a gait, keep the robot lifted and test each output individually with a known-good servo. Then calibrate the servo centers and directions for the physical assembly.
-
-The engineering idea is simple: isolate the actuator and signal path before adding the full motion sequence. A small diagnostic makes it easier to distinguish a wiring or connector problem from application behavior.
-
-[Wiring and diagnostic instructions](https://github.com/https-shubhamsahu/aurigen-c3-rover#servo-diagnostic)
+- **[flutter/flutter#196165](https://github.com/flutter/flutter/pull/196165)**, merged 17 Nov 2026: the test that analyzes every `flutter create` template used a hand-written list that predated `package_ffi`, so that template was never checked. It now loops over every template type, and the lint the new check found in the `package_ffi` build hook is fixed.
+- **[PostHog/posthog.com#21567](https://github.com/PostHog/posthog.com/pull/21567)**, merged: broken links and typos fixed in the Flutter and Supabase tutorials.
+- **[PostHog/posthog-android#1038](https://github.com/PostHog/posthog-android/pull/1038)**, in review: session replay keeps number fields and flagged password fields masked when text masking is off.
 
 ---
 
