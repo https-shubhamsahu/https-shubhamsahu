@@ -38,6 +38,7 @@ Most of what I build has a board in it: an ESP32 insole that scores gait with ru
 
 | Project | What it does | Stack |
 |---|---|---|
+| **[claude-16gb](https://github.com/https-shubhamsahu/claude-16gb)** | Run several Claude Code sessions on a 16 GB Linux laptop: stops the longest-idle session at a RAM peak, starts MCP servers on first use, caps builds | `Python` `systemd` |
 | **[Niva](https://github.com/https-shubhamsahu/niva)** | Smart insole: an ESP32 reads plantar pressure, impact and IMU data, and the software scores gait with explicit biomechanics rules | `ESP32` `Python` |
 | **[Aurigen C3 Rover](https://github.com/https-shubhamsahu/aurigen-c3-rover)** | ESP32-C3 walking robot with four SG90 servos, OLED eyes and BLE control · [site](https://github.com/https-shubhamsahu/aurigen-web) | `C++` `ESP32-C3` |
 | **[Aurigen Blocks](https://github.com/https-shubhamsahu/aurigen_apps_block_programming)** | Program an ESP32 from your browser: Blockly to C++, cloud compile, flash over Web Serial. You don't install a toolchain | `JavaScript` `arduino-cli` |
