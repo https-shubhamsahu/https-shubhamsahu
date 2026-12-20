@@ -21,6 +21,8 @@ I’m Shubham Sahu, founder of NO SUS and co-founder of Aurigen. I study Electro
 
 <!-- /official-identity -->
 
+Since December 2026 I've been a research intern at IIT Bombay's [Low Speed Experimental Aerodynamics Lab](https://sites.google.com/iitb.ac.in/exp-aero-lab). I'm building a strain-gauge sensor that measures the forces and torque on a rotor test stand.
+
 Most of what I build has a board in it: an ESP32 insole that scores gait with rules you can read, a four-servo walking rover, and a browser IDE that flashes an ESP32 over Web Serial. Before NO SUS I was an embedded coding intern at Fostride, an autonomous robotics intern at MakerWorks Lab, and Head of Product Development at TSEC's Robotics & Automation Club. I graduate in 2028.
 
 ## Building now: NO SUS
